@@ -92,9 +92,9 @@ async def lifespan(app: FastAPI):
 app = FastAPI(
     title="JobRadar",
     description=(
-        "Multi-agent job search intelligence system - LangGraph orchestration, "
-        "pgvector-based CV matching, Claude-powered analysis, and an MCP-backed "
-        "knowledge graph visualized with D3.js."
+        "Job matching pipeline - LangGraph orchestration, "
+        "pgvector-based CV matching, deterministic scoring and Claude-powered "
+        "explanations, with a D3.js dashboard."
     ),
     version="1.0.0",
     lifespan=lifespan,
